@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karan Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="main-container">
+      <header class="head">
+        <h1>Todo App</h1>
+      </header>
+
+      <section class="todo-box">
+        <section class="input-section">
+          <form id="todoForm" novalidate>
+            <label for="inpBox" class="visually-hidden">Enter Task :</label>
+            <input
+              name="task"
+              type="text"
+              placeholder="Enter a task"
+              autocomplete="off"
+              id="inpBox"
+              required
+            />
+            <button type="submit" id="todoBtn">Add</button>
+          </form>
+        </section>
+
+        <section class="list-section">
+          <ul class="list" id="todoList" aria-live="polite">
+            <!-- <li class="todo-item" data-id="1">
+              <span class="todo-text">text testing</span>
+              <div class="actions">
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delete-btn">Delete</button>
+              </div>
+            </li> -->
+          </ul>
+        </section>
+      </section>
+      <footer class="footer">Created by Karan</footer>
+    </main>
+    <script src="main.js" defer></script>
+  </body>
+</html>
